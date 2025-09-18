@@ -6,8 +6,8 @@ Tested with RHDP `Application Connectivity Workshop` as a starting point (may sw
 ---
 MCP work is in development. Ingress Gateway is not the only essential component to MCP; the Egress Gateway is also crucial for tasks such as Auth workflows, cross-cluster communication between agents & models, etc.  
 
-Blog post on MCP + Kuadrant: https://kuadrant.io/blog/mcp-kuadrant/
-Blog post on LLM API Protection: https://kuadrant.io/blog/token-rate-limiting/
+- Blog post on MCP + Kuadrant: https://kuadrant.io/blog/mcp-kuadrant/
+- Blog post on LLM API Protection: https://kuadrant.io/blog/token-rate-limiting/
 
 ---
 TODO:
