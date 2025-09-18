@@ -1,0 +1,25 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: Gateway
+metadata:
+  labels:
+    app.kubernetes.io/instance: ingress-gateway
+    kuadrant.io/lb-attribute-geo-code: GEO-EU
+  name: prod-web
+  namespace: ingress-gateway
+spec:
+  gatewayClassName: istio
+  listeners:
+  - allowedRoutes:
+      namespaces:
+        from: All
+    # Change below as needed to your travels subdomain
+    hostname: '*.travels.sandbox2969.opentlc.com'
+    name: api
+    port: 443
+    protocol: HTTPS
+    tls:
+      certificateRefs:
+      - group: ""
+        kind: Secret
+        name: api-tls
+      mode: Terminate
